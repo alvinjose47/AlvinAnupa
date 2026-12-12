@@ -3,7 +3,7 @@
    ============================================================ */
 
 // Paste your Google Apps Script "Web app URL" here (see SETUP-GUIDE.md, Step 2)
-const RSVP_URL = "PASTE_YOUR_GOOGLE_SCRIPT_URL_HERE";
+const RSVP_URL = "https://script.google.com/macros/s/AKfycbzB1zJ1whaOXEqYIs0PgEGKh6vs9oQHwWbM_iYEtPb51aKeHPddeLQ_k5UXybtjDmxyzQ/exec";
 
 // Wedding start: 25 Jan 2027, 3:00 PM India time
 const WEDDING_DATE = new Date("2027-01-25T15:00:00+05:30");
